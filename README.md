@@ -1,4 +1,4 @@
-# neon-plan-codex-exec
+# neon-plan-codex-exec (Antigravity-Plan-Codex-Exec)
 
 **English** | [简体中文](./README_CN.md)
 
